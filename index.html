@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Homepage</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f9f9f9; color: #333; }
+    header { background: #004466; color: #fff; padding: 20px 0; }
+    header .container { width: 90%; margin: auto; display: flex; justify-content: space-between; align-items: center; }
+    header nav ul { list-style: none; display: flex; }
+    header nav ul li { margin: 0 15px; }
+    header nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+    .hero { background: url('https://picsum.photos/1600/600') center/cover no-repeat; height: 500px; display: flex; align-items: center; justify-content: center; color: #fff; text-align: center; }
+    .hero h1 { font-size: 3em; margin-bottom: 20px; }
+    .hero p { font-size: 1.2em; margin-bottom: 20px; }
+    .hero a { background: #ff6600; padding: 10px 20px; color: #fff; text-decoration: none; border-radius: 5px; }
+    section { padding: 60px 20px; }
+    .container { width: 90%; margin: auto; }
+    .about { display: flex; gap: 20px; align-items: center; }
+    .about img { width: 50%; border-radius: 10px; }
+    .about-text { flex: 1; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .service { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; }
+    .service h3 { margin-bottom: 10px; color: #004466; }
+    .testimonials { background: #eee; text-align: center; }
+    .testimonial { margin-bottom: 30px; }
+    .testimonial p { font-style: italic; margin-bottom: 10px; }
+    footer { background: #004466; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>MyWebsite</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Welcome to Our Website</h1>
+      <p>We deliver quality and excellence in every project we handle.</p>
+      <a href="#services">Explore Services</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container about">
+      <img src="https://picsum.photos/600/400" alt="About Us">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+          We are a dedicated team of professionals who believe in creativity, innovation, and delivering top-notch solutions to our clients. Our mission is to make businesses thrive through technology and design.
+        </p>
+        <p>
+          With years of experience and a passion for excellence, we aim to build lasting relationships with our clients by providing outstanding services.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom: 40px;">Our Services</h2>
+      <div class="services">
+        <div class="service">
+          <h3>Web Design</h3>
+          <p>Creative and responsive website designs tailored for your business needs.</p>
+        </div>
+        <div class="service">
+          <h3>Development</h3>
+          <p>Robust and scalable development solutions that ensure performance.</p>
+        </div>
+        <div class="service">
+          <h3>Marketing</h3>
+          <p>Effective marketing strategies to help you reach your target audience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2 style="margin-bottom: 40px;">What Our Clients Say</h2>
+      <div class="testimonial">
+        <p>“The team exceeded our expectations. The website is stunning and functional!”</p>
+        <h4>- Sarah J.</h4>
+      </div>
+      <div class="testimonial">
+        <p>“Professional, reliable, and innovative. Highly recommended.”</p>
+        <h4>- David K.</h4>
+      </div>
+      <div class="testimonial">
+        <p>“Our business grew significantly after their marketing campaign.”</p>
+        <h4>- Maria L.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom: 30px;">Contact Us</h2>
+      <form style="max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" style="background:#004466; color:#fff; padding:10px; border:none; border-radius:5px; cursor:pointer;">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyWebsite. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
